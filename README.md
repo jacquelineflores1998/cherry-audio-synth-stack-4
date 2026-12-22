@@ -62,3 +62,4 @@ Set up one macro per layer from day one and save that as your template stack. It
 Cherry Audio and Synth Stack are trademarks of their respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Product behavior and available modules depend on the version you run.
 
 <!-- m:6101aeda88 -->
+
